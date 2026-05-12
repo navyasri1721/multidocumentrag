@@ -1,0 +1,11 @@
+streamlit
+langgraph
+langchain
+langchain-community
+langchain-groq
+rank-bm25
+pypdf
+python-docx
+python-pptx
+unstructured
+docx2txt
